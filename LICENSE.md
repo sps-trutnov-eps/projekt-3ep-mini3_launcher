@@ -1,6 +1,6 @@
 # The MIT License (MIT)
 
-Copyright (c) rok Zeman Tadeáš, Zbitek Ondřej, Uher Michal
+Copyright (c) 2026 Zeman Tadeáš, Zbitek Ondřej, Uher Michal
 
 Copyright (c) 2026 Střední průmyslová škola, Trutnov, Školní 101
 
